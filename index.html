@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homage Essentials | Clean Living Starts Here</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">HOMAGE <span>ESSENTIALS</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#refill">Refill Station</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero fade-in">
+        <div class="hero-content">
+            <h1>Clean Living Starts Here</h1>
+            <p>Premium cleaning products designed to deliver powerful results while promoting sustainable living.</p>
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="refill" class="section-padding bg-champagne fade-in">
+        <div class="container text-center">
+            <h2>The Refill Station</h2>
+            <p>Bring your container, refill your favorite essentials, and save while reducing single-use plastic.</p>
+            <div class="steps-grid">
+                <div class="step">
+                    <h3>1. Bring Bottle</h3>
+                    <p>Bring a clean, empty container of your choice.</p>
+                </div>
+                <div class="step">
+                    <h3>2. Tell Us Amount</h3>
+                    <p>Select your product and let us know the quantity.</p>
+                </div>
+                <div class="step">
+                    <h3>3. Pay & Go</h3>
+                    <p>Pay only for what you refill.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Our Catalog</h2>
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>Machine Wash Laundry Gel</h3>
+                        <p>Concentrated gel detergent for automatic washing machines.</p>
+                        <ul class="pricing-list">
+                            <li>20L - KES 4,500</li>
+                            <li>5L - KES 1,700</li>
+                            <li>2L - KES 700</li>
+                            <li>Refill/Litre - KES 240</li>
+                        </ul>
+                        <button class="btn btn-secondary order-btn" data-product="Machine Wash Laundry Gel">Order Inquiry</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>Oxy-Laundry Powder Detergent</h3>
+                        <p>Powerful detergent with integrated bleaching support.</p>
+                        <ul class="pricing-list">
+                            <li>20KG - KES 8,850</li>
+                            <li>5KG - KES 2,400</li>
+                            <li>1KG - KES 550</li>
+                            <li>500G - KES 300</li>
+                        </ul>
+                        <button class="btn btn-secondary order-btn" data-product="Oxy-Laundry Powder Detergent">Order Inquiry</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>Hard Water Powder Detergent</h3>
+                        <p>Specially suited for mineral-rich water environments.</p>
+                        <ul class="pricing-list">
+                            <li>20KG - KES 8,500</li>
+                            <li>5KG - KES 1,850</li>
+                            <li>1KG - KES 550</li>
+                            <li>500G - KES 300</li>
+                        </ul>
+                        <button class="btn btn-secondary order-btn" data-product="Hard Water Powder Detergent">Order Inquiry</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-navy text-champagne fade-in">
+        <div class="container form-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Ready to order or have questions about our professional cleaning solutions?</p>
+                <p><strong>Phone:</strong> 0746775951</p>
+                <p><strong>Email:</strong> homageessentials6@gmail.com</p>
+                <p><strong>Socials:</strong> @homage_essentials</p>
+            </div>
+            
+            <form action="https://formspree.io/f/xwvjwzpe" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" id="subject-field" placeholder="Subject / Product of Interest">
+                <textarea name="message" rows="5" placeholder="Your Message or Order Details" required></textarea>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Homage Essentials. Refill • Reuse • Reduce.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
